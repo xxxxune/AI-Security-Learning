@@ -23,6 +23,6 @@
 
 ### 5. 文件说明
 *   `lab_noise_think.py`：实验核心代码（调用本地模型 API 并处理噪声）。
-*   `experiment_log.txt`：完整的模型输出日志（包含模型的思考过程与结果）。
+*   `judge_process.txt`：完整的模型输出日志（包含模型的思考过程与结果）。
 *   `cat.png` / `dog.png`：实验用原图。
 *   `output/`：包含加噪后的生成图像示例。
